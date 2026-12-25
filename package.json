@@ -9,9 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
-    "@yusifaliyevpro/countries": "^6.0.0",
+    "@yusifaliyevpro/countries": "^6.0.3",
     "bootstrap-icons": "^1.13.2",
-    "next": "16.5.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "use-debounce": "^10.1.1"
@@ -23,8 +23,8 @@
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^10.17.0",
-    "eslint-config-next": "16.5.1",
-    "sass": "^1.109.0",
+    "eslint-config-next": "16.5.3",
+    "sass": "^2.3.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7"
   }
